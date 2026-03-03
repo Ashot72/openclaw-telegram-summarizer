@@ -1,0 +1,3 @@
+2026-03-03T11:37:39.453Z {"chatId":"7066309475","pathArg":"D:\\\\OpenClaw\\\\summarization\\\\summarize-pdf\\\\inbox\\\\Research Proposal.pdf","sendSummarizations":false}
+2026-03-03T12:03:32.031Z {"chatId":"7066309475","pathArg":"D:\\\\OpenClaw\\\\summarization\\\\summarize-pdf\\\\inbox\\\\Research Proposal.pdf","sendSummarizations":false}
+2026-03-03T13:24:42.831Z {"chatId":"7066309475","pathArg":"D:\\OpenClaw\\summarization\\summarize-file\\inbox\\AI.html","sendSummarizations":false}
