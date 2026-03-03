@@ -40,10 +40,10 @@ cp .env.example .env
 
 # Install dependencies (each skill has its own node_modules)
 npm install
-cd skills/openclaw-telegram-summarizer && npm install
+cd skills/summarization && npm install
 
 # Run watchers
-npm run watch
+cd ../../ && npm run watch
 
 ```
 
